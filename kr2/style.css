@@ -61,18 +61,26 @@ img {
     margin: 24px 0;
 }
 
+.section > [data-category] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
 .catalog-item {
-    display: grid;
-    grid-template-columns: minmax(0, 180px) minmax(0, 1fr);
-    align-items: start;
-    gap: 20px;
-    margin: 20px 0;
+    flex: 0 0 calc((100% - 32px) / 3);
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ddd;
     overflow-wrap: anywhere;
 }
 
 .catalog-item > img {
     display: block;
     width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin-bottom: 12px;
 }
 
 .person {
@@ -142,14 +150,15 @@ button {
     background: white;
 }
 
+@media (max-width: 900px) {
+    .catalog-item {
+        flex-basis: calc((100% - 16px) / 2);
+    }
+}
+
 @media (max-width: 600px) {
     .catalog-item {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 12px;
-    }
-
-    .catalog-item > img {
-        max-width: 220px;
+        flex-basis: 100%;
     }
 }
 
