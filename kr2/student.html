@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Об авторе и программе — Marlen</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">К содержанию</a>
+  <header>
+    <nav class="menu" aria-label="Основное меню">
+      <a class="nav-logo" href="index.html"><img src="images/logo.png" alt="Главная — Marlen"></a>
+      <a href="catalog.html">Каталог</a>
+      <a href="catalog.html#planters">Кашпо</a>
+      <a href="care.html">Уход</a>
+      <a href="order.html">Заказ</a>
+      <a href="student.html" aria-current="page">Об авторе</a>
+    </nav>
+  </header>
+  <main id="content">
+    <div><h1>Об авторе и программе</h1><p>Контрольная работа № 2 · НИУ ВШЭ</p></div>
+    <nav class="anchors" aria-label="Разделы страницы"><a href="#student">Студентка</a><a href="#programme">Программа</a><a href="#staff">Команда программы</a><a href="#top">К началу страницы</a></nav>
+    <p id="profile-status" role="status">Загружаем сведения…</p>
+    <noscript><p>Для загрузки сведений включите JavaScript.</p></noscript>
+    <section id="student" class="section"><h2>Студентка</h2><div id="student-card"></div></section>
+    <section id="programme" class="section"><h2>Образовательная программа</h2><div id="programme-details"></div></section>
+    <section id="staff" class="section"><h2>Команда программы</h2><div id="staff-cards"></div></section>
+    <template id="person-template"><article class="person">
+      <img alt="" loading="lazy">
+      <div><p class="person-role"></p><h3></h3><p class="person-detail"></p><a class="email"></a><div class="person-links"></div></div>
+    </article></template>
+  </main>
+  <footer>
+    <p><a href="#top">Наверх</a></p>
+  </footer>
+</body>
+</html>

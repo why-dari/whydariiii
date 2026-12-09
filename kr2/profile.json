@@ -1,0 +1,50 @@
+{
+  "student": {
+    "name": "Симонова Дарья Валерьевна",
+    "role": "Автор проекта",
+    "detail": "2-й курс · Высшая школа бизнеса НИУ ВШЭ",
+    "email": "dvsimonova@edu.hse.ru",
+    "photo": "images/student.jpg",
+    "links": [
+      {
+        "label": "Контрольная работа № 1",
+        "url": "https://why-dari.github.io/whydariiii/"
+      },
+      {
+        "label": "Контрольная работа № 2",
+        "url": "index.html"
+      }
+    ]
+  },
+  "programme": {
+    "name": "Маркетинг и рыночная аналитика",
+    "description": "Очная четырёхлетняя программа бакалавриата Высшей школы бизнеса НИУ ВШЭ в Москве. Студенты изучают маркетинг, менеджмент и анализ данных, исследуют рынки и поведение потребителей, разрабатывают маркетинговые стратегии и обосновывают решения с помощью данных.",
+    "url": "https://www.hse.ru/ba/marketing/"
+  },
+  "staff": [
+    {
+      "name": "Амиантов Сергей Витальевич",
+      "role": "Академический руководитель",
+      "email": "samiantov@hse.ru",
+      "photo": "images/amiantov.jpg",
+      "links": [
+        {
+          "label": "Профиль на сайте ВШЭ",
+          "url": "https://www.hse.ru/staff/amiantov/"
+        }
+      ]
+    },
+    {
+      "name": "Коваленко Анастасия Владимировна",
+      "role": "Менеджер программы",
+      "email": "a.kovalenko@hse.ru",
+      "photo": "images/kovalenko.jpg",
+      "links": [
+        {
+          "label": "Профиль на сайте ВШЭ",
+          "url": "https://www.hse.ru/org/persons/832476461"
+        }
+      ]
+    }
+  ]
+}

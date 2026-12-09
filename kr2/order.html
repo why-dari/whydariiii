@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заказ — Marlen</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">К содержанию</a>
+  <header>
+    <nav class="menu" aria-label="Основное меню">
+      <a class="nav-logo" href="index.html"><img src="images/logo.png" alt="Главная — Marlen"></a>
+      <a href="catalog.html">Каталог</a>
+      <a href="catalog.html#planters">Кашпо</a>
+      <a href="care.html">Уход</a>
+      <a href="order.html" aria-current="page">Заказ</a>
+      <a href="student.html">Об авторе</a>
+    </nav>
+  </header>
+  <main id="content">
+    <div><h1>Оформление заказа</h1><p>Выберите изделие, количество и способ получения.</p></div>
+    <nav class="anchors" aria-label="Разделы страницы"><a href="#form">Форма заказа</a><a href="#delivery">Получение</a><a href="#top">К началу страницы</a></nav>
+    <section id="form" class="section">
+      <h2>Форма заказа</h2>
+      <p class="form-note">Учебная форма. Сервер покажет полученные поля в новой вкладке. Для проверки используйте вымышленное имя.</p>
+      <form id="order-form" action="https://httpbin.org/post" method="post" target="_blank" rel="noopener">
+        <label for="customer-name">Имя</label>
+        <input id="customer-name" name="customer_name" type="text" autocomplete="off" maxlength="80" pattern=".*\S.*" required placeholder="Например, Анна">
+        <label for="product">Изделие</label>
+        <select id="product" name="product" required><option value="" selected disabled>Выберите изделие</option></select>
+        <label for="quantity">Количество, шт.</label>
+        <input id="quantity" name="quantity" type="number" min="1" max="99" step="1" required placeholder="1">
+        <fieldset><legend>Способ получения</legend>
+          <label class="radio"><input type="radio" name="delivery_method" value="Самовывоз" required> Самовывоз</label>
+          <label class="radio"><input type="radio" name="delivery_method" value="Доставка" required> Доставка</label>
+        </fieldset>
+        <button type="submit" disabled>Отправить заказ</button>
+        <p id="form-status" role="status">Загружаем список изделий…</p>
+        <noscript><p>Для загрузки списка изделий включите JavaScript.</p></noscript>
+      </form>
+    </section>
+    <section id="delivery" class="section"><h2>Получение</h2><p>Стоимость и сроки доставки зависят от города и размеров изделия. Условия доставки и самовывоза можно уточнить напрямую у мастерской.</p><a href="https://t.me/MarinaRotan">Telegram мастерской</a></section>
+  </main>
+  <footer>
+    <p><a href="#top">Наверх</a></p>
+  </footer>
+</body>
+</html>

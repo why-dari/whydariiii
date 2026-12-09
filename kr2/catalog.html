@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог — Marlen</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#content">К содержанию</a>
+  <header>
+    <nav class="menu" aria-label="Основное меню">
+      <a class="nav-logo" href="index.html"><img src="images/logo.png" alt="Главная — Marlen"></a>
+      <a href="catalog.html" aria-current="page">Каталог</a>
+      <a href="catalog.html#planters">Кашпо</a>
+      <a href="care.html">Уход</a>
+      <a href="order.html">Заказ</a>
+      <a href="student.html">Об авторе</a>
+    </nav>
+  </header>
+  <main id="content">
+    <div><h1>Каталог</h1><p>Мебель, кашпо и декор из искусственного ротанга.</p></div>
+    <nav class="anchors" aria-label="Разделы страницы"><a href="#furniture">Мебель</a><a href="#planters">Кашпо и вазы</a><a href="#decor">Декор</a><a href="#top">К началу страницы</a></nav>
+    <p id="catalog-status" role="status">Загружаем изделия…</p>
+    <noscript><p>Для загрузки каталога включите JavaScript.</p></noscript>
+    <section id="furniture" class="section"><h2>Мебель</h2><div data-category="furniture"></div></section>
+    <section id="planters" class="section"><h2>Кашпо и вазы</h2><div data-category="planters"></div></section>
+    <section id="decor" class="section"><h2>Декор</h2><div data-category="decor"></div></section>
+    <template id="product-template"><article class="catalog-item">
+      <img loading="lazy" alt="">
+      <div><h3></h3><p></p><p><strong></strong></p><p><a>Выбрать</a></p></div>
+    </article></template>
+  </main>
+  <footer>
+    <p><a href="#top">Наверх</a></p>
+  </footer>
+</body>
+</html>

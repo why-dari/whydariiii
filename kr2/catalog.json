@@ -1,0 +1,98 @@
+[
+  {
+    "id": "venetsiya",
+    "category": "furniture",
+    "name": "Комплект «Венеция»",
+    "description": "Кресло и стол из искусственного ротанга.",
+    "price": "Кресло 25 000 ₽ · стол 20 000 ₽",
+    "photo": "images/venetsiya.jpg"
+  },
+  {
+    "id": "tsezar",
+    "category": "furniture",
+    "name": "Комплект «Цезарь»",
+    "description": "Два кресла и стол из искусственного ротанга.",
+    "price": "77 000 ₽",
+    "photo": "images/tsezar.jpg"
+  },
+  {
+    "id": "volna",
+    "category": "furniture",
+    "name": "Лежак «Волна»",
+    "description": "Длина 2 м, ширина 65 см.",
+    "price": "50 000 ₽",
+    "photo": "images/volna.jpg"
+  },
+  {
+    "id": "dior",
+    "category": "furniture",
+    "name": "Двухместное подвесное кресло",
+    "description": "Алюминиевый каркас, плетение Dior.",
+    "price": "50 000 ₽",
+    "photo": "images/dior.jpg"
+  },
+  {
+    "id": "kaplya",
+    "category": "furniture",
+    "name": "Подвесное кресло «Капля»",
+    "description": "Плетёное кресло с алюминиевым каркасом.",
+    "price": "27 000 ₽",
+    "photo": "images/kaplya.jpg"
+  },
+  {
+    "id": "puf",
+    "category": "furniture",
+    "name": "Пуфик",
+    "description": "Размер 40 × 40 см.",
+    "price": "7 000 ₽",
+    "photo": "images/puf.jpg"
+  },
+  {
+    "id": "ulitka",
+    "category": "planters",
+    "name": "Кашпо «Улитка»",
+    "description": "Объём 12 л.",
+    "price": "6 000 ₽",
+    "photo": "images/ulitka.jpg"
+  },
+  {
+    "id": "shar_kashpo",
+    "category": "planters",
+    "name": "Кашпо «Шар»",
+    "description": "Объём 10 л.",
+    "price": "3 000 ₽",
+    "photo": "images/shar_kashpo.jpg"
+  },
+  {
+    "id": "botinok",
+    "category": "planters",
+    "name": "Кашпо «Ботинок»",
+    "description": "Фигурное кашпо из искусственного ротанга.",
+    "price": "6 000 ₽",
+    "photo": "images/botinok.jpg"
+  },
+  {
+    "id": "vaza_shar",
+    "category": "planters",
+    "name": "Ваза «Шар»",
+    "description": "Объём 32 л, высота 43 см.",
+    "price": "6 000 ₽",
+    "photo": "images/vaza_shar.jpg"
+  },
+  {
+    "id": "vaza",
+    "category": "planters",
+    "name": "Ваза",
+    "description": "Объём 16 л, высота 85,5 см.",
+    "price": "9 000 ₽",
+    "photo": "images/vaza.jpg"
+  },
+  {
+    "id": "fonar",
+    "category": "decor",
+    "name": "Уличный фонарь",
+    "description": "Размер 40 × 25 × 20 см.",
+    "price": "7 000 ₽",
+    "photo": "images/fonar.jpg"
+  }
+]
